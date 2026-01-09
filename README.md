@@ -27,3 +27,11 @@ A simple Flutter mobile application that fetches and displays real-time weather 
 - Geolocator for location services
 
 ---
+## 🤖 AI Usage Declaration
+
+This project was developed with the assistance of Cursor AI, which was used to:
+
+- Generate Flutter boilerplate code
+- Assist with API integration
+- Improve code structure and readability
+- Debug and optimize implementation
