@@ -1,16 +1,29 @@
-# assignment_lumos_logic
+# 🌦️ Flutter Weather App
 
-A new Flutter project.
+A simple Flutter mobile application that fetches and displays real-time weather information based on the user’s current location. The app demonstrates API integration, state management, error handling, and clean UI design following Flutter best practices.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📱 Features
 
-A few resources to get you started if this is your first Flutter project:
+- Fetches real-time weather data from the OpenWeatherMap API
+- Displays current:
+    - Temperature
+    - Weather condition description
+- Automatically detects the user’s current location
+- Uses state management for efficient data handling
+- Graceful error handling for network and API failures
+- Clean and minimal UI
+- Developed using AI-assisted tools (Cursor AI)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
+
+- Flutter (Dart)
+- OpenWeatherMap API
+- Provider (State Management)
+- HTTP package for API requests
+- Geolocator for location services
+
+---
